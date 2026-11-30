@@ -99,5 +99,5 @@ public static class SelectableUtil
     /// Whether this Selectable is currently highlighted by the active event system.
     /// </summary>
     public static bool IsSelected(this Selectable self) =>
-        EventSystem.current.currentSelectedGameObject == self.gameObject;
+        self != null && EventSystem.current.currentSelectedGameObject == self.gameObject;
 }
